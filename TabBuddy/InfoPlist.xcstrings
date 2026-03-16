@@ -1,0 +1,16 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "localizations" : {
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "TabBuddy" } }
+      }
+    },
+    "CFBundleName" : {
+      "localizations" : {
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "TabBuddy" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

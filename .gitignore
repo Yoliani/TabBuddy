@@ -1,0 +1,16 @@
+.build
+dist/
+/build
+
+# Sparkle private key — never commit this; it lives in the macOS Keychain
+sparkle_private_key*
+*.private_key.superpowers/
+.worktrees/
+.superpowers/
+.claude/
+.agents/
+docs/
+.DS_Store
+skills-lock.json
+xcuserdata/
+*.xcuserstate

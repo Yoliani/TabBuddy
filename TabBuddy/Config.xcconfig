@@ -1,0 +1,5 @@
+// Sparkle auto-update configuration
+// SPARKLE_PRIVATE_ED_KEY must be set locally in Xcode Build Settings (never commit it)
+
+SPARKLE_PUBLIC_ED_KEY = pphxrah19nBOhX+4G5lXGLKjgAghv+PSVOnCigKTgSo=
+SPARKLE_FEED_URL = https://raw.githubusercontent.com/Yoliani/TabBuddy/main/appcast.xml

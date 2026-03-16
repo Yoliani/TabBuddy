@@ -1,0 +1,49 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Background Squircle -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5AC8FA"/>
+      <stop offset="100%" stop-color="#007AFF"/>
+    </linearGradient>
+
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="white" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+
+  <rect
+    x="64"
+    y="64"
+    width="896"
+    height="896"
+    rx="220"
+    fill="none"
+  />
+
+  <!-- Buddy Face Circle -->
+  <circle cx="512" cy="470" r="210" fill="white" opacity="0.95"/>
+
+  <!-- Eyes -->
+  <circle cx="440" cy="440" r="22" fill="#007AFF"/>
+  <circle cx="584" cy="440" r="22" fill="#007AFF"/>
+
+  <!-- Smile -->
+  <path
+    d="M420 520 Q512 600 604 520"
+    stroke="#007AFF"
+    stroke-width="24"
+    fill="none"
+    stroke-linecap="round"
+  />
+
+  <!-- macOS window tabs -->
+  <rect x="300" y="660" width="420" height="120" rx="40"
+        fill="url(#glass)" />
+
+  <circle cx="360" cy="720" r="16" fill="#FF5F57"/>
+  <circle cx="410" cy="720" r="16" fill="#FEBC2E"/>
+  <circle cx="460" cy="720" r="16" fill="#28C840"/>
+
+</svg>
