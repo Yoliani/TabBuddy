@@ -1,401 +1,1129 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "About" : {
-      "comment" : "Settings tab title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Acerca de" } } }
-    },
-    "Accessibility" : {
-      "comment" : "Settings > General row title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Accesibilidad" } } }
-    },
-    "Accessibility access granted" : {
-      "comment" : "Onboarding permission step — status pill when granted",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Acceso de accesibilidad concedido" } } }
-    },
-    "Activation Hotkey" : {
-      "comment" : "Settings hotkeys tab card title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Atajo de activación" } } }
-    },
-    "All Windows" : {
-      "comment" : "Switcher panel section header",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Todas las ventanas" } } }
-    },
-    "All Windows at Once" : {
-      "comment" : "Onboarding welcome feature title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Todas las ventanas a la vez" } } }
-    },
-    "Allow" : {
-      "comment" : "Button label — grant automation permission",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Permitir" } } }
-    },
-    "Allow Browser Access" : {
-      "comment" : "Onboarding automation step headline",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Permitir acceso al navegador" } } }
-    },
-    "Allowed" : {
-      "comment" : "Automation permission row status — granted",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Permitido" } } }
-    },
-    "Apps" : {
-      "comment" : "Settings tab title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Apps" } } }
-    },
-    "Apps checked below will be excluded from the switcher list." : {
-      "comment" : "Settings > Apps tab description",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Las apps marcadas a continuación se excluirán de la lista del conmutador." } } }
-    },
-    "Appearance" : {
-      "comment" : "Settings preferences tab card title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Apariencia" } } }
-    },
-    "Auto-launch when you log in." : {
-      "comment" : "Settings > General row description",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Se abre automáticamente al iniciar sesión." } } }
-    },
-    "Beta" : {
-      "comment" : "Settings experimental card badge",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Beta" } } }
-    },
-    "Browser Access" : {
-      "comment" : "Settings browsers tab card title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Acceso al navegador" } } }
-    },
-    "Browsers" : {
-      "comment" : "Settings tab title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Navegadores" } } }
-    },
-    "Check for updates" : {
-      "comment" : "Settings > About row title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscar actualizaciones" } } }
-    },
-    "Check Now" : {
-      "comment" : "Settings > About check for updates button",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Verificar ahora" } } }
-    },
-    "Click \"Open System Settings\" below" : {
-      "comment" : "Onboarding permission instruction step 1",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Haz clic en \"Abrir Configuración del Sistema\" a continuación" } } }
-    },
-    "Close" : {
-      "comment" : "Settings footer close button",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Cerrar" } } }
-    },
-    "Compact mode" : {
-      "comment" : "Settings > Appearance row title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Modo compacto" } } }
-    },
-    "Continue →" : {
-      "comment" : "Button label — advance to next step after permission granted",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Continuar →" } } }
-    },
-    "Custom shortcut" : {
-      "comment" : "Settings > Hotkeys row title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Atajo personalizado" } } }
-    },
-    "Denied" : {
-      "comment" : "Automation permission row status — denied",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Denegado" } } }
-    },
-    "Denied — open System Settings to enable" : {
-      "comment" : "Settings > Browsers status label for denied automation permission",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Denegado — abre Configuración del Sistema para habilitarlo" } } }
-    },
-    "Experimental" : {
-      "comment" : "Settings experimental card section title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Experimental" } } }
-    },
-    "Filter windows and browser tabs by name, URL, or title." : {
-      "comment" : "Onboarding welcome feature description — Instant Search",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Filtra ventanas y pestañas del navegador por nombre, URL o título." } } }
-    },
-    "General" : {
-      "comment" : "Settings tab title and General card title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "General" } } }
-    },
-    "Get Started" : {
-      "comment" : "Onboarding welcome primary button",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Comenzar" } } }
-    },
-    "Grant" : {
-      "comment" : "Button — open accessibility settings to grant permission",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Conceder" } } }
-    },
-    "Granted" : {
-      "comment" : "Settings > Browsers automation status label",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Concedido" } } }
-    },
-    "Granted ✓" : {
-      "comment" : "Settings > General accessibility permission pill — granted state",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Concedido ✓" } } }
-    },
-    "Hidden Apps" : {
-      "comment" : "Settings apps tab card title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Apps ocultas" } } }
-    },
-    "Hotkeys" : {
-      "comment" : "Settings tab title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Atajos" } } }
-    },
-    "I've Enabled It" : {
-      "comment" : "Onboarding permission step — continue button before confirmed",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Lo he habilitado" } } }
-    },
-    "Include at least one modifier key." : {
-      "comment" : "Settings > Hotkeys custom shortcut row description",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Incluye al menos una tecla modificadora." } } }
-    },
-    "Instant Search" : {
-      "comment" : "Onboarding welcome feature title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Búsqueda instantánea" } } }
-    },
-    "Jump to any window or tab without reaching for the mouse." : {
-      "comment" : "Onboarding welcome feature description — One-Key Switching",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Salta a cualquier ventana o pestaña sin usar el ratón." } } }
-    },
-    "Liquid Glass" : {
-      "comment" : "Settings experimental row title — brand name, typically unchanged",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Liquid Glass" } } }
-    },
-    "Meet TabBuddy" : {
-      "comment" : "Onboarding welcome headline",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Conoce TabBuddy" } } }
-    },
-    "Menu bar icon" : {
-      "comment" : "Settings > Appearance menu bar icon picker label",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Ícono de barra de menú" } } }
-    },
-    "Needed for window switching." : {
-      "comment" : "Settings > General accessibility row description",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Necesario para el cambio de ventanas." } } }
-    },
-    "Needs access" : {
-      "comment" : "Settings > General accessibility permission pill — not granted state",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Necesita acceso" } } }
-    },
-    "No apps running." : {
-      "comment" : "Settings > Apps tab empty state",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay apps en ejecución." } } }
-    },
-    "No supported browsers found." : {
-      "comment" : "Settings/Onboarding empty state — no browsers installed",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No se encontraron navegadores compatibles." } } }
-    },
-    "No tabs found" : {
-      "comment" : "WindowRow expanded tab list empty state",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No se encontraron pestañas" } } }
-    },
-    "No windows open" : {
-      "comment" : "Switcher panel empty state — no windows",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No hay ventanas abiertas" } } }
-    },
-    "Not currently open" : {
-      "comment" : "Settings > Browsers automation status label",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "No está abierto actualmente" } } }
-    },
-    "Not yet requested" : {
-      "comment" : "Settings > Browsers automation status label",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Aún no solicitado" } } }
-    },
-    "Nothing found for \"%@\"" : {
-      "comment" : "Switcher panel empty state — search text yielded no results (searchText = String)",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Nada encontrado para \"%@\"" } } }
-    },
-    "Off? Set a custom shortcut below." : {
-      "comment" : "Settings > Hotkeys replace cmd+tab row description",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Desactivado? Configura un atajo personalizado a continuación." } } }
-    },
-    "One Quick Setup Step" : {
-      "comment" : "Onboarding permission step headline — permission not yet granted",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Un paso rápido de configuración" } } }
-    },
-    "One-Key Switching" : {
-      "comment" : "Onboarding welcome feature title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Cambio con una tecla" } } }
-    },
-    "Open System Settings" : {
-      "comment" : "Button — open macOS System Settings",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir Configuración del Sistema" } } }
-    },
-    "Open an app and try again" : {
-      "comment" : "Switcher panel empty state subtext — no windows at all",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Abre una app e inténtalo de nuevo" } } }
-    },
-    "Open to Allow" : {
-      "comment" : "Onboarding automation row button — browser not running",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Abrir para permitir" } } }
-    },
-    "Permission Granted!" : {
-      "comment" : "Onboarding permission step headline — after permission granted",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "¡Permiso concedido!" } } }
-    },
-    "Pick your icon vibe." : {
-      "comment" : "Settings > Appearance menu bar icon picker description",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Elige el estilo de tu ícono." } } }
-    },
-    "Press ⌘Tab to activate TabBuddy." : {
-      "comment" : "Settings > Hotkeys info text when cmd+tab mode is on",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Presiona ⌘Tab para activar TabBuddy." } } }
-    },
-    "Recent" : {
-      "comment" : "Switcher panel section header — recently used windows",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Recientes" } } }
-    },
-    "Refresh" : {
-      "comment" : "Button label — refresh permission or browser list",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualizar" } } }
-    },
-    "Replace ⌘Tab" : {
-      "comment" : "Settings > Hotkeys row title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Reemplazar ⌘Tab" } } }
-    },
-    "Return here — TabBuddy detects it automatically" : {
-      "comment" : "Onboarding permission instruction step 3",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Regresa aquí — TabBuddy lo detecta automáticamente" } } }
-    },
-    "Search windows & tabs…" : {
-      "comment" : "Switcher panel search field placeholder",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscar ventanas y pestañas…" } } }
-    },
-    "See every open window across all your apps in a single panel." : {
-      "comment" : "Onboarding welcome feature description — All Windows at Once",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Ve cada ventana abierta de todas tus apps en un solo panel." } } }
-    },
-    "Select TabBuddy and flip the toggle on" : {
-      "comment" : "Onboarding permission instruction step 2",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Selecciona TabBuddy y activa el interruptor" } } }
-    },
-    "Settings" : {
-      "comment" : "Settings window title badge",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Configuración" } } }
-    },
-    "Show a thumbnail when hovering over a window row." : {
-      "comment" : "Settings experimental window preview row description",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Muestra una miniatura al pasar el cursor sobre una fila de ventana." } } }
-    },
-    "Show more windows in less space." : {
-      "comment" : "Settings > Appearance compact mode row description",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Muestra más ventanas en menos espacio." } } }
-    },
-    "Skip" : {
-      "comment" : "Onboarding skip button",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Omitir" } } }
-    },
-    "Skip for Now" : {
-      "comment" : "Onboarding automation step — continue without granting any browser",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Omitir por ahora" } } }
-    },
-    "Start Using TabBuddy" : {
-      "comment" : "Onboarding complete step primary button",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Empezar a usar TabBuddy" } } }
-    },
-    "Start at Login" : {
-      "comment" : "Onboarding complete step toggle label",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Iniciar al iniciar sesión" } } }
-    },
-    "Start at login" : {
-      "comment" : "Settings > General toggle label",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Iniciar al iniciar sesión" } } }
-    },
-    "Stay on the latest version." : {
-      "comment" : "Settings > About check for updates row description",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Mantente en la versión más reciente." } } }
-    },
-    "Switcher position" : {
-      "comment" : "Settings > Appearance switcher position picker label",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Posición del conmutador" } } }
-    },
-    "System Settings" : {
-      "comment" : "Button — open macOS System Settings (short label)",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Configuración del Sistema" } } }
-    },
-    "TabBuddy can now see and switch your windows." : {
-      "comment" : "Onboarding permission step description — after permission granted",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "TabBuddy ahora puede ver y cambiar tus ventanas." } } }
-    },
-    "TabBuddy is ready to use." : {
-      "comment" : "Onboarding complete step subheadline",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "TabBuddy está listo para usar." } } }
-    },
-    "TabBuddy needs Accessibility access to manage windows and tabs — a macOS requirement for any window-switching tool." : {
-      "comment" : "Onboarding permission step description — before permission granted",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "TabBuddy necesita acceso de Accesibilidad para gestionar ventanas y pestañas — un requisito de macOS para cualquier herramienta de cambio de ventanas." } } }
-    },
-    "TabBuddy reads tab titles and URLs from your browsers using macOS Automation." : {
-      "comment" : "Settings > Browsers tab description",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "TabBuddy lee los títulos y URLs de tus pestañas del navegador usando Automatización de macOS." } } }
-    },
-    "TabBuddy reads your open browser tabs — titles and URLs — using macOS Automation. Grant access for each browser you use below." : {
-      "comment" : "Onboarding automation step description",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "TabBuddy lee tus pestañas abiertas del navegador — títulos y URLs — usando Automatización de macOS. Concede acceso a cada navegador que uses a continuación." } } }
-    },
-    "The smarter window & tab switcher for macOS" : {
-      "comment" : "Onboarding welcome subheadline",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "El conmutador de ventanas y pestañas más inteligente para macOS" } } }
-    },
-    "These features may change or be removed in future updates." : {
-      "comment" : "Settings experimental card disclaimer",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Estas funciones pueden cambiar o eliminarse en futuras actualizaciones." } } }
-    },
-    "Try a different search" : {
-      "comment" : "Switcher panel empty state subtext — search yielded no results",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Prueba con otra búsqueda" } } }
-    },
-    "Type shortcut…" : {
-      "comment" : "ShortcutRecorderNSView recording placeholder drawn via NSAttributedString",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Escribe el atajo…" } } }
-    },
-    "Unknown" : {
-      "comment" : "Settings > Browsers automation status label — fallback",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Desconocido" } } }
-    },
-    "Updates" : {
-      "comment" : "Settings > About card title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Actualizaciones" } } }
-    },
-    "Use system glass material for the switcher panel. Requires macOS Tahoe." : {
-      "comment" : "Settings experimental Liquid Glass row description",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Usa el material de vidrio del sistema para el panel. Requiere macOS Tahoe." } } }
-    },
-    "Waiting for accessibility access…" : {
-      "comment" : "Onboarding permission step status pill — waiting state",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Esperando acceso de accesibilidad…" } } }
-    },
-    "Where should the panel appear?" : {
-      "comment" : "Settings > Appearance switcher position picker description",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "¿Dónde debería aparecer el panel?" } } }
-    },
-    "Window preview" : {
-      "comment" : "Settings experimental window preview row title",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "Vista previa de ventana" } } }
-    },
-    "You're all set!" : {
-      "comment" : "Onboarding complete step headline",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "¡Todo listo!" } } }
-    },
-    "hidden" : {
-      "comment" : "Accessibility label state suffix — app is hidden from switcher",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "oculto" } } }
-    },
-    "just now" : {
-      "comment" : "Relative time — activated less than 5 seconds ago",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "ahora mismo" } } }
-    },
-    "visible" : {
-      "comment" : "Accessibility label state suffix — app is visible in switcher",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "visible" } } }
-    },
-    "%llds ago" : {
-      "comment" : "Relative time — N seconds ago (s = Int seconds)",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "hace %lld s" } } }
+    "" : {
+
+    },
+    "—" : {
+
+    },
+    "%@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "%lld" : {
+
     },
     "%lldm ago" : {
       "comment" : "Relative time — N minutes ago (m = Int minutes)",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "hace %lld m" } } }
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hace %lld m"
+          }
+        }
+      }
+    },
+    "%llds ago" : {
+      "comment" : "Relative time — N seconds ago (s = Int seconds)",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hace %lld s"
+          }
+        }
+      }
     },
     "← Back" : {
       "comment" : "Onboarding back button",
-      "localizations" : { "es" : { "stringUnit" : { "state" : "translated", "value" : "← Atrás" } } }
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "← Atrás"
+          }
+        }
+      }
+    },
+    "⌘" : {
+
+    },
+    "About" : {
+      "comment" : "Settings tab title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acerca de"
+          }
+        }
+      }
+    },
+    "Accessibility" : {
+      "comment" : "Settings > General row title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accesibilidad"
+          }
+        }
+      }
+    },
+    "Accessibility access granted" : {
+      "comment" : "Onboarding permission step — status pill when granted",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acceso de accesibilidad concedido"
+          }
+        }
+      }
+    },
+    "Activation Hotkey" : {
+      "comment" : "Settings hotkeys tab card title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atajo de activación"
+          }
+        }
+      }
+    },
+    "All Windows" : {
+      "comment" : "Switcher panel section header",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todas las ventanas"
+          }
+        }
+      }
+    },
+    "All Windows at Once" : {
+      "comment" : "Onboarding welcome feature title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Todas las ventanas a la vez"
+          }
+        }
+      }
+    },
+    "Allow" : {
+      "comment" : "Button label — grant automation permission",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permitir"
+          }
+        }
+      }
+    },
+    "Allow Browser Access" : {
+      "comment" : "Onboarding automation step headline",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permitir acceso al navegador"
+          }
+        }
+      }
+    },
+    "Allowed" : {
+      "comment" : "Automation permission row status — granted",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Permitido"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+      "comment" : "Settings preferences tab card title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apariencia"
+          }
+        }
+      }
+    },
+    "Apps" : {
+      "comment" : "Settings tab title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apps"
+          }
+        }
+      }
+    },
+    "Apps checked below will be excluded from the switcher list." : {
+      "comment" : "Settings > Apps tab description",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las apps marcadas a continuación se excluirán de la lista del conmutador."
+          }
+        }
+      }
+    },
+    "Auto-launch when you log in." : {
+      "comment" : "Settings > General row description",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se abre automáticamente al iniciar sesión."
+          }
+        }
+      }
+    },
+    "Beta" : {
+      "comment" : "Settings experimental card badge",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beta"
+          }
+        }
+      }
+    },
+    "Browser Access" : {
+      "comment" : "Settings browsers tab card title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acceso al navegador"
+          }
+        }
+      }
+    },
+    "Browsers" : {
+      "comment" : "Settings tab title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Navegadores"
+          }
+        }
+      }
+    },
+    "Check for updates" : {
+      "comment" : "Settings > About row title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar actualizaciones"
+          }
+        }
+      }
+    },
+    "Check Now" : {
+      "comment" : "Settings > About check for updates button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verificar ahora"
+          }
+        }
+      }
+    },
+    "Click \"Open System Settings\" below" : {
+      "comment" : "Onboarding permission instruction step 1",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haz clic en \"Abrir Configuración del Sistema\" a continuación"
+          }
+        }
+      }
+    },
+    "Close" : {
+      "comment" : "Settings footer close button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cerrar"
+          }
+        }
+      }
+    },
+    "Compact mode" : {
+      "comment" : "Settings > Appearance row title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modo compacto"
+          }
+        }
+      }
+    },
+    "Continue →" : {
+      "comment" : "Button label — advance to next step after permission granted",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuar →"
+          }
+        }
+      }
+    },
+    "Custom shortcut" : {
+      "comment" : "Settings > Hotkeys row title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atajo personalizado"
+          }
+        }
+      }
+    },
+    "Denied" : {
+      "comment" : "Automation permission row status — denied",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Denegado"
+          }
+        }
+      }
+    },
+    "Denied — open System Settings to enable" : {
+      "comment" : "Settings > Browsers status label for denied automation permission",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Denegado — abre Configuración del Sistema para habilitarlo"
+          }
+        }
+      }
+    },
+    "Experimental" : {
+      "comment" : "Settings experimental card section title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Experimental"
+          }
+        }
+      }
+    },
+    "Filter windows and browser tabs by name, URL, or title." : {
+      "comment" : "Onboarding welcome feature description — Instant Search",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filtra ventanas y pestañas del navegador por nombre, URL o título."
+          }
+        }
+      }
+    },
+    "General" : {
+      "comment" : "Settings tab title and General card title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "General"
+          }
+        }
+      }
+    },
+    "Get Started" : {
+      "comment" : "Onboarding welcome primary button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comenzar"
+          }
+        }
+      }
+    },
+    "Grant" : {
+      "comment" : "Button — open accessibility settings to grant permission",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conceder"
+          }
+        }
+      }
+    },
+    "Granted" : {
+      "comment" : "Settings > Browsers automation status label",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Concedido"
+          }
+        }
+      }
+    },
+    "Granted ✓" : {
+      "comment" : "Settings > General accessibility permission pill — granted state",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Concedido ✓"
+          }
+        }
+      }
+    },
+    "hidden" : {
+      "comment" : "Accessibility label state suffix — app is hidden from switcher",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "oculto"
+          }
+        }
+      }
+    },
+    "Hidden Apps" : {
+      "comment" : "Settings apps tab card title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apps ocultas"
+          }
+        }
+      }
+    },
+    "Hotkeys" : {
+      "comment" : "Settings tab title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Atajos"
+          }
+        }
+      }
+    },
+    "I've Enabled It" : {
+      "comment" : "Onboarding permission step — continue button before confirmed",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lo he habilitado"
+          }
+        }
+      }
+    },
+    "Include at least one modifier key." : {
+      "comment" : "Settings > Hotkeys custom shortcut row description",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Incluye al menos una tecla modificadora."
+          }
+        }
+      }
+    },
+    "Instant Search" : {
+      "comment" : "Onboarding welcome feature title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Búsqueda instantánea"
+          }
+        }
+      }
+    },
+    "Jump to any window or tab without reaching for the mouse." : {
+      "comment" : "Onboarding welcome feature description — One-Key Switching",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salta a cualquier ventana o pestaña sin usar el ratón."
+          }
+        }
+      }
+    },
+    "just now" : {
+      "comment" : "Relative time — activated less than 5 seconds ago",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ahora mismo"
+          }
+        }
+      }
+    },
+    "Liquid Glass" : {
+      "comment" : "Settings experimental row title — brand name, typically unchanged",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liquid Glass"
+          }
+        }
+      }
+    },
+    "Meet TabBuddy" : {
+      "comment" : "Onboarding welcome headline",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conoce TabBuddy"
+          }
+        }
+      }
+    },
+    "Menu bar icon" : {
+      "comment" : "Settings > Appearance menu bar icon picker label",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ícono de barra de menú"
+          }
+        }
+      }
+    },
+    "Needed for window switching." : {
+      "comment" : "Settings > General accessibility row description",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Necesario para el cambio de ventanas."
+          }
+        }
+      }
+    },
+    "Needs access" : {
+      "comment" : "Settings > General accessibility permission pill — not granted state",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Necesita acceso"
+          }
+        }
+      }
+    },
+    "No apps running." : {
+      "comment" : "Settings > Apps tab empty state",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay apps en ejecución."
+          }
+        }
+      }
+    },
+    "No supported browsers found." : {
+      "comment" : "Settings/Onboarding empty state — no browsers installed",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se encontraron navegadores compatibles."
+          }
+        }
+      }
+    },
+    "No tabs found" : {
+      "comment" : "WindowRow expanded tab list empty state",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No se encontraron pestañas"
+          }
+        }
+      }
+    },
+    "No windows open" : {
+      "comment" : "Switcher panel empty state — no windows",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No hay ventanas abiertas"
+          }
+        }
+      }
+    },
+    "Not currently open" : {
+      "comment" : "Settings > Browsers automation status label",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No está abierto actualmente"
+          }
+        }
+      }
+    },
+    "Not yet requested" : {
+      "comment" : "Settings > Browsers automation status label",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aún no solicitado"
+          }
+        }
+      }
+    },
+    "Nothing found for \"%@\"" : {
+      "comment" : "Switcher panel empty state — search text yielded no results (searchText = String)",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nada encontrado para \"%@\""
+          }
+        }
+      }
+    },
+    "Off? Set a custom shortcut below." : {
+      "comment" : "Settings > Hotkeys replace cmd+tab row description",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Desactivado? Configura un atajo personalizado a continuación."
+          }
+        }
+      }
+    },
+    "One Quick Setup Step" : {
+      "comment" : "Onboarding permission step headline — permission not yet granted",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un paso rápido de configuración"
+          }
+        }
+      }
+    },
+    "One-Key Switching" : {
+      "comment" : "Onboarding welcome feature title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cambio con una tecla"
+          }
+        }
+      }
+    },
+    "Open an app and try again" : {
+      "comment" : "Switcher panel empty state subtext — no windows at all",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abre una app e inténtalo de nuevo"
+          }
+        }
+      }
+    },
+    "Open System Settings" : {
+      "comment" : "Button — open macOS System Settings",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir Configuración del Sistema"
+          }
+        }
+      }
+    },
+    "Open to Allow" : {
+      "comment" : "Onboarding automation row button — browser not running",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abrir para permitir"
+          }
+        }
+      }
+    },
+    "Permission Granted!" : {
+      "comment" : "Onboarding permission step headline — after permission granted",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¡Permiso concedido!"
+          }
+        }
+      }
+    },
+    "Pick your icon vibe." : {
+      "comment" : "Settings > Appearance menu bar icon picker description",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elige el estilo de tu ícono."
+          }
+        }
+      }
+    },
+    "Press ⌘Tab to activate TabBuddy." : {
+      "comment" : "Settings > Hotkeys info text when cmd+tab mode is on",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Presiona ⌘Tab para activar TabBuddy."
+          }
+        }
+      }
+    },
+    "Recent" : {
+      "comment" : "Switcher panel section header — recently used windows",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recientes"
+          }
+        }
+      }
+    },
+    "Refresh" : {
+      "comment" : "Button label — refresh permission or browser list",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualizar"
+          }
+        }
+      }
+    },
+    "Replace ⌘Tab" : {
+      "comment" : "Settings > Hotkeys row title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reemplazar ⌘Tab"
+          }
+        }
+      }
+    },
+    "Return here — TabBuddy detects it automatically" : {
+      "comment" : "Onboarding permission instruction step 3",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Regresa aquí — TabBuddy lo detecta automáticamente"
+          }
+        }
+      }
+    },
+    "Search windows & tabs…" : {
+      "comment" : "Switcher panel search field placeholder",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buscar ventanas y pestañas…"
+          }
+        }
+      }
+    },
+    "See every open window across all your apps in a single panel." : {
+      "comment" : "Onboarding welcome feature description — All Windows at Once",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ve cada ventana abierta de todas tus apps en un solo panel."
+          }
+        }
+      }
+    },
+    "Select TabBuddy and flip the toggle on" : {
+      "comment" : "Onboarding permission instruction step 2",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selecciona TabBuddy y activa el interruptor"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "comment" : "Settings window title badge",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuración"
+          }
+        }
+      }
+    },
+    "Show a thumbnail when hovering over a window row." : {
+      "comment" : "Settings experimental window preview row description",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muestra una miniatura al pasar el cursor sobre una fila de ventana."
+          }
+        }
+      }
+    },
+    "Show more windows in less space." : {
+      "comment" : "Settings > Appearance compact mode row description",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Muestra más ventanas en menos espacio."
+          }
+        }
+      }
+    },
+    "Skip" : {
+      "comment" : "Onboarding skip button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Omitir"
+          }
+        }
+      }
+    },
+    "Skip for Now" : {
+      "comment" : "Onboarding automation step — continue without granting any browser",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Omitir por ahora"
+          }
+        }
+      }
+    },
+    "Start at login" : {
+      "comment" : "Settings > General toggle label",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Iniciar al iniciar sesión"
+          }
+        }
+      }
+    },
+    "Start at Login" : {
+      "comment" : "Onboarding complete step toggle label",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Iniciar al iniciar sesión"
+          }
+        }
+      }
+    },
+    "Start Using TabBuddy" : {
+      "comment" : "Onboarding complete step primary button",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empezar a usar TabBuddy"
+          }
+        }
+      }
+    },
+    "Stay on the latest version." : {
+      "comment" : "Settings > About check for updates row description",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mantente en la versión más reciente."
+          }
+        }
+      }
+    },
+    "Switcher position" : {
+      "comment" : "Settings > Appearance switcher position picker label",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Posición del conmutador"
+          }
+        }
+      }
+    },
+    "System Settings" : {
+      "comment" : "Button — open macOS System Settings (short label)",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Configuración del Sistema"
+          }
+        }
+      }
+    },
+    "TabBuddy" : {
+
+    },
+    "TabBuddy can now see and switch your windows." : {
+      "comment" : "Onboarding permission step description — after permission granted",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TabBuddy ahora puede ver y cambiar tus ventanas."
+          }
+        }
+      }
+    },
+    "TabBuddy is ready to use." : {
+      "comment" : "Onboarding complete step subheadline",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TabBuddy está listo para usar."
+          }
+        }
+      }
+    },
+    "TabBuddy needs Accessibility access to manage windows and tabs — a macOS requirement for any window-switching tool." : {
+      "comment" : "Onboarding permission step description — before permission granted",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TabBuddy necesita acceso de Accesibilidad para gestionar ventanas y pestañas — un requisito de macOS para cualquier herramienta de cambio de ventanas."
+          }
+        }
+      }
+    },
+    "TabBuddy reads tab titles and URLs from your browsers using macOS Automation." : {
+      "comment" : "Settings > Browsers tab description",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TabBuddy lee los títulos y URLs de tus pestañas del navegador usando Automatización de macOS."
+          }
+        }
+      }
+    },
+    "TabBuddy reads your open browser tabs — titles and URLs — using macOS Automation. Grant access for each browser you use below." : {
+      "comment" : "Onboarding automation step description",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TabBuddy lee tus pestañas abiertas del navegador — títulos y URLs — usando Automatización de macOS. Concede acceso a cada navegador que uses a continuación."
+          }
+        }
+      }
+    },
+    "The smarter window & tab switcher for macOS" : {
+      "comment" : "Onboarding welcome subheadline",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El conmutador de ventanas y pestañas más inteligente para macOS"
+          }
+        }
+      }
+    },
+    "These features may change or be removed in future updates." : {
+      "comment" : "Settings experimental card disclaimer",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Estas funciones pueden cambiar o eliminarse en futuras actualizaciones."
+          }
+        }
+      }
+    },
+    "Try a different search" : {
+      "comment" : "Switcher panel empty state subtext — search yielded no results",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prueba con otra búsqueda"
+          }
+        }
+      }
+    },
+    "Type shortcut…" : {
+      "comment" : "ShortcutRecorderNSView recording placeholder drawn via NSAttributedString",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Escribe el atajo…"
+          }
+        }
+      }
+    },
+    "Unknown" : {
+      "comment" : "Settings > Browsers automation status label — fallback",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desconocido"
+          }
+        }
+      }
+    },
+    "Updates" : {
+      "comment" : "Settings > About card title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actualizaciones"
+          }
+        }
+      }
+    },
+    "Use system glass material for the switcher panel. Requires macOS Tahoe." : {
+      "comment" : "Settings experimental Liquid Glass row description",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usa el material de vidrio del sistema para el panel. Requiere macOS Tahoe."
+          }
+        }
+      }
+    },
+    "v%@ · build %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "v%1$@ · build %2$@"
+          }
+        }
+      }
+    },
+    "visible" : {
+      "comment" : "Accessibility label state suffix — app is visible in switcher",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "visible"
+          }
+        }
+      }
+    },
+    "Waiting for accessibility access…" : {
+      "comment" : "Onboarding permission step status pill — waiting state",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esperando acceso de accesibilidad…"
+          }
+        }
+      }
+    },
+    "Where should the panel appear?" : {
+      "comment" : "Settings > Appearance switcher position picker description",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¿Dónde debería aparecer el panel?"
+          }
+        }
+      }
+    },
+    "Window preview" : {
+      "comment" : "Settings experimental window preview row title",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vista previa de ventana"
+          }
+        }
+      }
+    },
+    "You're all set!" : {
+      "comment" : "Onboarding complete step headline",
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "¡Todo listo!"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

@@ -8,14 +8,16 @@
 import SwiftUI
 import AppKit
 import Combine
+import ScreenCaptureKit
 
 // MARK: - Step Enum
 
 private enum OnboardingStep: Int, CaseIterable {
-    case welcome    = 0
-    case permission = 1
-    case automation = 2
-    case complete   = 3
+    case welcome         = 0
+    case permission      = 1
+    case automation      = 2
+    case screenRecording = 3
+    case complete        = 4
 }
 
 // MARK: - Root Container
@@ -117,6 +119,15 @@ struct OnboardingView: View {
             AutomationStepView(
                 onBack: {
                     withAnimation(.easeInOut(duration: 0.3)) { currentStep = .permission }
+                },
+                onComplete: {
+                    withAnimation(.easeInOut(duration: 0.3)) { currentStep = .screenRecording }
+                }
+            )
+        case .screenRecording:
+            ScreenRecordingStepView(
+                onBack: {
+                    withAnimation(.easeInOut(duration: 0.3)) { currentStep = .automation }
                 },
                 onComplete: {
                     withAnimation(.easeInOut(duration: 0.3)) { currentStep = .complete }
@@ -639,7 +650,158 @@ private struct OnboardingAutomationRow: View {
     }
 }
 
-// MARK: - Step 4: Complete
+// MARK: - Step 4: Screen Recording
+
+private struct ScreenRecordingStepView: View {
+    let onBack: () -> Void
+    let onComplete: () -> Void
+
+    @State private var isGranted: Bool = CGPreflightScreenCaptureAccess()
+    @State private var didAutoAdvance = false
+    @State private var didPlayGrantSound = false
+    @State private var dotPulse = false
+
+    private let timer = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
+
+    private let instructions: [(String, String)] = [
+        ("1", String(localized: "Click \"Request Access\" below")),
+        ("2", String(localized: "In System Settings, enable TabBuddy under Screen & System Audio Recording")),
+        ("3", String(localized: "Return here — TabBuddy detects it automatically")),
+    ]
+
+    var body: some View {
+        VStack(spacing: 0) {
+            ZStack {
+                Circle()
+                    .fill((isGranted ? Color.tbGreen : Color.tbPrimary).opacity(0.14))
+                    .frame(width: 76, height: 76)
+
+                Image(systemName: isGranted ? "checkmark.rectangle.fill" : "rectangle.dashed.badge.record")
+                    .font(.system(size: 34))
+                    .foregroundColor(isGranted ? .tbGreen : .tbPrimary)
+                    .shadow(
+                        color: (isGranted ? Color.tbGreen : Color.tbPrimary).opacity(0.4),
+                        radius: 10, x: 0, y: 4
+                    )
+            }
+            .animation(.spring(response: 0.45, dampingFraction: 0.5), value: isGranted)
+            .padding(.top, 32)
+
+            VStack(spacing: 8) {
+                Text(isGranted ? "Screen Recording Allowed!" : "Enable Window Preview")
+                    .font(.system(size: 22, weight: .bold, design: .rounded))
+                    .foregroundColor(.white)
+
+                Text(isGranted
+                     ? "TabBuddy can now show live window previews."
+                     : "TabBuddy uses Screen Recording to show a thumbnail preview when you hover over a window. This is optional — you can skip it.")
+                    .font(.system(size: 13, weight: .regular))
+                    .multilineTextAlignment(.center)
+                    .foregroundColor(.white.opacity(0.6))
+                    .fixedSize(horizontal: false, vertical: true)
+                    .padding(.horizontal, 36)
+            }
+            .padding(.top, 16)
+
+            HStack(spacing: 7) {
+                Circle()
+                    .fill(isGranted ? Color.tbGreen : Color.tbYellow)
+                    .frame(width: 8, height: 8)
+                    .shadow(color: (isGranted ? Color.tbGreen : Color.tbYellow).opacity(0.9), radius: 4)
+                    .scaleEffect(dotPulse ? 1.5 : 1.0)
+                    .opacity(dotPulse ? 0.45 : 1.0)
+                    .onAppear {
+                        guard !isGranted else { return }
+                        withAnimation(.easeInOut(duration: 0.85).repeatForever(autoreverses: true)) {
+                            dotPulse = true
+                        }
+                    }
+                Text(isGranted ? "Screen recording access granted" : "Waiting for screen recording access…")
+                    .font(.system(size: 12, weight: .medium, design: .rounded))
+                    .foregroundColor(isGranted ? .tbGreen : .tbYellow)
+            }
+            .padding(.top, 14)
+            .animation(.easeInOut(duration: 0.3), value: isGranted)
+
+            if !isGranted {
+                VStack(alignment: .leading, spacing: 14) {
+                    ForEach(instructions, id: \.0) { step, text in
+                        PermissionInstructionRow(number: step, text: text)
+                    }
+                }
+                .padding(.top, 24)
+                .padding(.horizontal, 36)
+                .transition(.opacity.combined(with: .move(edge: .top)))
+            }
+
+            Spacer(minLength: 0)
+
+            VStack(spacing: 10) {
+                if !isGranted {
+                    Button {
+                        CGRequestScreenCaptureAccess()
+                        // After requesting, open System Settings for the user
+                        if let url = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_ScreenCapture") {
+                            NSWorkspace.shared.open(url)
+                        }
+                    } label: {
+                        Text("Request Access")
+                            .font(.system(size: 14, weight: .semibold, design: .rounded))
+                            .foregroundColor(.white)
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 12)
+                            .background(Color.tbPrimary)
+                            .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                    }
+                    .buttonStyle(.plain)
+                    .onHover { isHovered in isHovered ? NSCursor.pointingHand.push() : NSCursor.pop() }
+                }
+
+                Button(action: onComplete) {
+                    Text(isGranted ? "Continue →" : "Skip for Now")
+                        .font(.system(size: 14, weight: isGranted ? .semibold : .medium, design: .rounded))
+                        .foregroundColor(isGranted ? .white : .white.opacity(0.75))
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 12)
+                        .background(isGranted ? Color.tbGreen : Color.white.opacity(0.1))
+                        .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                        .animation(.easeInOut(duration: 0.3), value: isGranted)
+                }
+                .buttonStyle(.plain)
+                .onHover { isHovered in isHovered ? NSCursor.pointingHand.push() : NSCursor.pop() }
+
+                Button(action: onBack) {
+                    Text("← Back")
+                        .font(.system(size: 12, weight: .regular, design: .rounded))
+                        .foregroundColor(.white.opacity(0.3))
+                }
+                .buttonStyle(.plain)
+                .onHover { isHovered in isHovered ? NSCursor.pointingHand.push() : NSCursor.pop() }
+            }
+            .padding(.horizontal, 32)
+            .padding(.bottom, 32)
+        }
+        .onReceive(timer) { _ in
+            guard !isGranted else { return }
+            let granted = CGPreflightScreenCaptureAccess()
+            if granted {
+                dotPulse = false
+                withAnimation(.easeInOut(duration: 0.3)) { isGranted = true }
+                if !didPlayGrantSound {
+                    NSSound(named: "Pop")?.play()
+                    didPlayGrantSound = true
+                }
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.9) {
+                    guard !didAutoAdvance else { return }
+                    didAutoAdvance = true
+                    onComplete()
+                }
+            }
+        }
+    }
+}
+
+// MARK: - Step 5: Complete
 
 private struct CompleteStepView: View {
     let onDone: () -> Void

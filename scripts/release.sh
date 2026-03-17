@@ -81,7 +81,7 @@ if command -v create-dmg &>/dev/null; then
         --icon "TabBuddy.app" 175 190 \
         --app-drop-link 425 190 \
         "$DMG_PATH" \
-        "$APP_PATH"
+        "$APP_PATH" || echo "WARNING: create-dmg exited with an error (DMG may already exist). Continuing."
 else
     echo "WARNING: create-dmg not found. Install with: brew install create-dmg"
     echo "Skipping DMG creation."
@@ -103,25 +103,76 @@ else
     echo ""
     echo "==> Signing update (copy this into appcast.xml):"
     echo ""
-    "$SIGN_UPDATE" "$ZIP_PATH"
+    "$SIGN_UPDATE" "$ZIP_PATH" || true
     echo ""
 fi
 
 ZIP_SIZE=$(stat -f%z "$ZIP_PATH")
 echo "==> Zip size: $ZIP_SIZE bytes"
-echo ""
-echo "==> Done! Next steps:"
-echo "    1. Create a GitHub release tagged v$VERSION"
-echo "    2. Upload $ZIP_PATH (for Sparkle auto-update)"
-if [[ -f "$DMG_PATH" ]]; then
-echo "    3. Upload $DMG_PATH (for manual installs)"
-echo "    4. Copy the edSignature above into appcast.xml"
-echo "    5. Set length=\"$ZIP_SIZE\" in appcast.xml"
-echo "    6. Commit and push appcast.xml to main"
-echo "    7. Publish the GitHub release"
+
+# ── Auto-update appcast.xml ───────────────────────────────────────────────────
+if [[ -n "$SIGN_UPDATE" ]]; then
+    echo ""
+    echo "==> Updating appcast.xml..."
+
+    SIGN_OUTPUT=$("$SIGN_UPDATE" "$ZIP_PATH" 2>&1)
+    echo "    sign_update output: $SIGN_OUTPUT"
+    # Try XML attribute format first (sparkle:edSignature="..."), then raw format
+    ED_SIG=$(echo "$SIGN_OUTPUT" | grep -o 'edSignature="[^"]*"' | cut -d'"' -f2 || true)
+    if [[ -z "$ED_SIG" ]]; then
+        # Newer Sparkle: sign_update outputs just the base64 signature string
+        ED_SIG=$(echo "$SIGN_OUTPUT" | grep -v '^$' | head -1 || true)
+    fi
+    if [[ -z "$ED_SIG" ]]; then
+        echo "WARNING: Could not parse edSignature — appcast.xml not updated."
+    else
+        PUB_DATE=$(date -u "+%a, %d %b %Y %T +0000")
+        APPCAST="$REPO_ROOT/appcast.xml"
+
+        # Replace placeholder or existing values in the single <enclosure> block
+        sed -i '' \
+            -e "s|sparkle:edSignature=\"[^\"]*\"|sparkle:edSignature=\"$ED_SIG\"|" \
+            -e "s|length=\"[^\"]*\"|length=\"$ZIP_SIZE\"|" \
+            -e "s|url=\"https://github.com/Yoliani/TabBuddy/releases/download/[^\"]*\"|url=\"https://github.com/Yoliani/TabBuddy/releases/download/v$VERSION/TabBuddy.zip\"|" \
+            -e "s|<sparkle:shortVersionString>[^<]*</sparkle:shortVersionString>|<sparkle:shortVersionString>$VERSION</sparkle:shortVersionString>|" \
+            -e "s|<title>TabBuddy [^<]*</title>|<title>TabBuddy $VERSION</title>|" \
+            -e "s|<pubDate>[^<]*</pubDate>|<pubDate>$PUB_DATE</pubDate>|" \
+            "$APPCAST"
+
+        echo "    ✓ appcast.xml updated (signature, length, url, version, date)"
+    fi
+fi
+
+# ── Create GitHub release ─────────────────────────────────────────────────────
+if ! command -v gh &>/dev/null; then
+    echo ""
+    echo "WARNING: 'gh' CLI not found. Install with: brew install gh"
+    echo "Skipping GitHub release creation."
 else
-echo "    3. Copy the edSignature above into appcast.xml"
-echo "    4. Set length=\"$ZIP_SIZE\" in appcast.xml"
-echo "    5. Commit and push appcast.xml to main"
-echo "    6. Publish the GitHub release"
+    echo ""
+    echo "==> Creating GitHub release v$VERSION..."
+
+    # Commit & push updated appcast.xml first
+    cd "$REPO_ROOT"
+    if [[ -n "$(git status --porcelain appcast.xml)" ]]; then
+        git add appcast.xml
+        git commit -m "chore: update appcast.xml for v$VERSION"
+        git push origin main
+        echo "    ✓ appcast.xml committed and pushed"
+    fi
+
+    RELEASE_NOTES="TabBuddy v$VERSION"
+
+    UPLOAD_ASSETS=("$ZIP_PATH")
+    [[ -f "$DMG_PATH" ]] && UPLOAD_ASSETS+=("$DMG_PATH")
+
+    gh release create "v$VERSION" \
+        --title "TabBuddy v$VERSION" \
+        --notes "$RELEASE_NOTES" \
+        "${UPLOAD_ASSETS[@]}"
+
+    echo "    ✓ GitHub release v$VERSION created and assets uploaded"
+    echo ""
+    echo "==> Done! Release is live:"
+    echo "    https://github.com/Yoliani/TabBuddy/releases/tag/v$VERSION"
 fi

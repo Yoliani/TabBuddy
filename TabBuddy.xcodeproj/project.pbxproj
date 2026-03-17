@@ -285,6 +285,7 @@
 				INFOPLIST_KEY_NSAccessibilityUsageDescription = "TabBuddy needs Accessibility access to intercept keyboard shortcuts for window switching.";
 				INFOPLIST_KEY_NSAppleEventsUsageDescription = "TabBuddy needs Automation permission to read browser tabs and switch between them.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSScreenCaptureDescription = "TabBuddy uses Screen Recording to show live window previews when hovering over a window in the switcher.";
 				INFOPLIST_KEY_SUAllowsAutomaticUpdates = YES;
 				INFOPLIST_KEY_SUEnableAutomaticChecks = YES;
 				INFOPLIST_KEY_SUFeedURL = "$(SPARKLE_FEED_URL)";
@@ -293,7 +294,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 0.0.8;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = dev.yoliani.TabBuddy;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -342,6 +343,7 @@
 				INFOPLIST_KEY_NSAccessibilityUsageDescription = "TabBuddy needs Accessibility access to intercept keyboard shortcuts for window switching.";
 				INFOPLIST_KEY_NSAppleEventsUsageDescription = "TabBuddy needs Automation permission to read browser tabs and switch between them.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSScreenCaptureDescription = "TabBuddy uses Screen Recording to show live window previews when hovering over a window in the switcher.";
 				INFOPLIST_KEY_SUAllowsAutomaticUpdates = YES;
 				INFOPLIST_KEY_SUEnableAutomaticChecks = YES;
 				INFOPLIST_KEY_SUFeedURL = "$(SPARKLE_FEED_URL)";
@@ -350,7 +352,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 0.0.8;
+				MARKETING_VERSION = 1.0.1;
 				PRODUCT_BUNDLE_IDENTIFIER = dev.yoliani.TabBuddy;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";

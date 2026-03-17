@@ -35,7 +35,7 @@ struct SettingsView: View {
 
             SettingsFooter()
         }
-        .frame(width: 440, height: 490)
+        .frame(width: 480, height: 540)
         .background(
             ZStack {
                 VisualEffectView(material: .hudWindow, blendingMode: .behindWindow)
@@ -668,6 +668,8 @@ private struct SettingsTabLabel: View {
                 .font(.system(size: 11, weight: .medium))
             Text(tab.title)
                 .font(.system(size: 12, weight: .semibold, design: .rounded))
+                .lineLimit(1)
+                .fixedSize()
         }
         .foregroundStyle(isSelected ? Color.tbPrimary : Color.white.opacity(isHovered ? 0.90 : 0.55))
         .padding(.horizontal, 11)
